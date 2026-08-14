@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#11100e">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <title>反向进攻｜私人实盘</title>
+  <style>
+    :root{--bg:#f3f0e8;--ink:#181714;--muted:#706b61;--card:#fffdf8;--line:#ded8cc;--hot:#d34a2e;--good:#137657;--warn:#a76316;--shadow:0 12px 35px rgba(43,35,24,.08)}
+    *{box-sizing:border-box}html{background:var(--bg);color:var(--ink);font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}body{margin:0;min-height:100vh}button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+    .gate{min-height:100svh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 80% 10%,#f6c48f 0,transparent 35%),#171612;color:#fff}
+    .gate-card{width:min(430px,100%);padding:34px;border:1px solid #4a463d;border-radius:24px;background:rgba(35,33,29,.9);box-shadow:0 28px 80px #0008}
+    .mark{display:inline-grid;place-items:center;width:42px;height:42px;border:1px solid #e8a96d;border-radius:50%;color:#e8a96d;font-weight:900}.gate h1{font-size:32px;line-height:1.12;margin:26px 0 10px}.gate p{color:#bdb8ad;line-height:1.7;margin:0 0 24px}.gate label{display:block;color:#d9d3c8;font-size:13px;margin-bottom:8px}.gate input{width:100%;padding:15px;border:1px solid #5b564c;border-radius:12px;background:#11100e;color:#fff;outline:none}.gate input:focus{border-color:#e8a96d}.primary{width:100%;margin-top:12px;padding:14px;border:0;border-radius:12px;background:#e66b42;color:#fff;font-weight:800}.gate-error{min-height:22px;margin-top:10px;color:#ff9d80;font-size:13px}
+    main{width:min(1180px,calc(100% - 32px));margin:auto;padding:24px 0 56px}.top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding:20px 0 26px}.eyebrow{font-size:11px;letter-spacing:.18em;color:var(--hot);font-weight:900}.top h1{font-family:Georgia,"Songti SC",serif;font-size:clamp(34px,6vw,68px);line-height:.95;margin:12px 0 0}.top-side{text-align:right;color:var(--muted);font-size:13px;line-height:1.7}.icon-btn{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 13px;color:var(--ink)}
+    .privacy{display:flex;align-items:center;gap:12px;padding:12px 15px;border:1px solid #bfd7cb;border-radius:14px;background:#eaf4ef;color:#215c47;font-size:13px}.dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 0 5px #cfe7dc;flex:0 0 auto}
+    .grid{display:grid;gap:14px}.hero{grid-template-columns:1.7fr 1fr;margin:14px 0}.metrics{grid-template-columns:repeat(4,1fr);margin-bottom:14px}.two{grid-template-columns:1.45fr 1fr;margin-bottom:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.card h2{font-size:19px;margin:0 0 14px}.card>span,.metric small,.note{color:var(--muted);font-size:12px;line-height:1.6}.action{background:#1d1b17;color:#fff;border-color:#1d1b17}.action h2{font-size:clamp(23px,4vw,36px);line-height:1.22;margin:20px 0 12px}.action p{color:#bbb5aa;line-height:1.7;margin:0}.pill{display:inline-block!important;color:#f1b27f!important;border:1px solid #6a4a34;border-radius:999px;padding:5px 10px}.warn{color:#ffc477!important;border-color:#8b5d27!important}
+    .account strong,.metric strong{display:block;font-family:Georgia,serif;font-size:30px;margin:8px 0}.account p{color:var(--muted);font-size:13px}.account button,.small-btn{border:1px solid var(--line);border-radius:10px;background:#fff;padding:9px 12px;font-weight:700}.metric strong{font-size:27px}.up{color:var(--hot)!important}.down{color:var(--good)!important}
+    .table-wrap{overflow:auto;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}th{text-align:left;color:var(--muted);font-weight:500;border-bottom:1px solid var(--line);padding:9px}td{padding:11px 9px;border-bottom:1px solid #eee9df}.signal-row{background:#fff0e7}.actions{list-style:none;margin:0;padding:0}.actions li{padding:13px 0;border-bottom:1px solid var(--line)}.actions b,.actions span{display:block}.actions span{margin-top:4px;color:var(--muted);font-size:12px}.history{margin-top:14px}.history-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.status{font-size:12px;color:var(--muted)}footer{padding:24px 4px;color:var(--muted);font-size:11px;line-height:1.7}
+    .modal{position:fixed;inset:0;z-index:5;display:grid;place-items:center;padding:18px;background:#171612bb;backdrop-filter:blur(4px)}.modal form{width:min(520px,100%);max-height:90svh;overflow:auto;background:var(--card);border-radius:20px;padding:24px}.modal label{display:block;margin:13px 0 6px;color:var(--muted);font-size:13px}.modal input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}.form-actions button{padding:10px 18px;border:0;border-radius:10px;background:#1d1b17;color:#fff}.form-actions .secondary{background:#e7e1d7;color:var(--ink)}
+    @media(max-width:760px){main{width:min(100% - 20px,620px);padding-top:10px}.top{padding:14px 4px 20px}.top-side{font-size:11px}.top h1{font-size:39px}.hero,.two{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.card{padding:16px;border-radius:15px}.action{order:-1}.history{padding:14px}.privacy{align-items:flex-start}.form-row{grid-template-columns:1fr}.mobile-hide{display:none}.metric strong{font-size:24px}}
+    @media(max-width:390px){.metrics{grid-template-columns:1fr}.top h1{font-size:34px}}
+  </style>
+</head>
+<body>
+  <section id="gate" class="gate">
+    <form id="unlock-form" class="gate-card">
+      <span class="mark">私</span>
+      <h1>反向进攻<br>私人实盘</h1>
+      <p>持仓数据已加密。密码只在这台设备上用于解锁，不会发送到服务器。</p>
+      <label for="password">访问密码</label>
+      <input id="password" type="password" autocomplete="current-password" required autofocus>
+      <button class="primary" type="submit">解锁实盘</button>
+      <div id="gate-error" class="gate-error"></div>
+    </form>
+  </section>
+
+  <main id="app" class="hidden">
+    <header class="top">
+      <div><div class="eyebrow">PRIVATE LIVE ACCOUNT</div><h1>红利低波<br>反向进攻实盘</h1></div>
+      <div class="top-side"><button id="lock" class="icon-btn">锁定</button><br><span id="signal-time">读取最新信号…</span></div>
+    </header>
+    <section class="privacy"><span class="dot"></span><b>账户数据已加密</b><span>不连接券商，不保存账号密码；行情打开即更新。</span></section>
+
+    <section class="grid hero">
+      <article class="card action"><span id="signal-pill" class="pill">读取中</span><h2 id="next-action">正在读取下一交易日动作</h2><p id="reason">使用完整收盘数据生成信号，盘中价格只用于估值。</p></article>
+      <article class="card account"><span>当前账户权益</span><strong id="equity">—</strong><p id="allocation">—</p><small id="pnl">—</small><br><button id="edit" type="button">更新实际持仓</button></article>
+    </section>
+
+    <section class="grid metrics">
+      <article class="card metric"><span>512890 目标</span><strong id="target-defense">—</strong><small id="defense-reason">—</small></article>
+      <article class="card metric"><span>进攻腿目标</span><strong id="target-offense">—</strong><small id="offense-name">—</small></article>
+      <article class="card metric"><span>模型现金目标</span><strong id="target-cash">—</strong><small>按冻结规则计算</small></article>
+      <article class="card metric"><span>下一执行日</span><strong id="execution-date">—</strong><small>收盘信号，次日执行</small></article>
+    </section>
+
+    <section class="grid two">
+      <article class="card"><h2>实际持仓</h2><div class="table-wrap"><table><thead><tr><th>代码</th><th>份额</th><th>成本</th><th>今开</th><th>最新/收盘</th><th>市值</th><th>浮盈亏</th></tr></thead><tbody id="positions"></tbody></table></div></article>
+      <article class="card"><h2>按策略机械对齐</h2><ul id="actions" class="actions"><li>等待信号</li></ul><p class="note">你当前含主观提前建仓。这里仅显示与模型目标的机械差异，不会自动下单；交易前请自行核对。</p></article>
+    </section>
+
+    <section class="card history">
+      <div class="history-head"><div><h2>最近每日开盘与收盘</h2><p class="note">信号日标橙色；每次打开页面自动刷新。</p></div><button id="refresh" class="small-btn">刷新</button></div>
+      <div class="table-wrap"><table><thead><tr><th>日期</th><th>512890 开盘</th><th>512890 收盘</th><th>512480 开盘</th><th>512480 收盘</th><th>信号</th></tr></thead><tbody id="history"></tbody></table></div>
+      <p id="update-status" class="status"></p>
+    </section>
+    <footer>仅用于执行既定规则与记录，不构成投资建议。券商账户暂不接入，也不会自动下单。策略信号来自原反向进攻看板；行情来自东方财富公开接口。</footer>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <form id="account-form">
+      <h2>更新实际持仓</h2>
+      <label>现金</label><input name="cash" type="number" min="0" step="0.01" required>
+      <div class="form-row"><div><label>512890 份额</label><input name="shares-512890" type="number" min="0" step="100" required></div><div><label>512890 成本</label><input name="cost-512890" type="number" min="0" step="0.001" required></div></div>
+      <div class="form-row"><div><label>512480 份额</label><input name="shares-512480" type="number" min="0" step="100" required></div><div><label>512480 成本</label><input name="cost-512480" type="number" min="0" step="0.001" required></div></div>
+      <div class="form-actions"><button id="cancel" class="secondary" type="button">取消</button><button type="submit">加密保存</button></div>
+    </form>
+  </div>
+
+  <script>
+    const SOURCE='https://mcwang721.github.io/lowvol-inverse-offense/data.json';
+    const EMBEDDED={salt:'m17r8C5fnIpM/m8XGgxnVw==',iv:'QXpJFy4R3wzk5UtI',ciphertext:'hCq7kV3Va1xGB2Wr7RxJ/eYRf13l67SSbh6cvVLztII836JiQyDkP9DWL1oWFZKrl7JnqaMpj17RIMO3ILT9lAAt0Uw9qFZHT05vvuuWpcWIsNVXSzQ++pP29JGoxPODGTTk62G2X+cS1lyiPefyyZJSNI6W9fWQVHvfPT/Bm9MIjLPHi0+QiRTD9GKFVblwOepyaiZ707bT3ZLMUVZW3l72kArSvTRLjoPOkPnEKVjW4NeUUVd5SWihDWfT3AHm4JExqMvzC6ejzwP+znTq'};
+    const STORE='inverse-offense-private-encrypted-v1';
+    let account=null,key=null,signal=null,quotes={},bars={};
+    const $=id=>document.getElementById(id), b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)), toB64=u=>btoa(String.fromCharCode(...u));
+    const money=n=>Number.isFinite(n)?`¥${n.toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2})}`:'—';
+    const pct=n=>Number.isFinite(n)?`${(n*100).toFixed(1)}%`:'—';
+    const secid=code=>`${code.startsWith('5')?'1':'0'}.${code}`;
+
+    async function derive(password){const raw=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(EMBEDDED.salt),iterations:210000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+    async function decrypt(password){const saved=JSON.parse(localStorage.getItem(STORE)||'null')||EMBEDDED;key=await derive(password);const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(saved.iv)},key,b64(saved.ciphertext));return JSON.parse(new TextDecoder().decode(plain))}
+    async function encryptSave(value){const iv=crypto.getRandomValues(new Uint8Array(12));const cipher=await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify(value)));localStorage.setItem(STORE,JSON.stringify({iv:toB64(iv),ciphertext:toB64(new Uint8Array(cipher))}))}
+    function jsonp(url){return new Promise((resolve,reject)=>{const cb=`q${Date.now()}${Math.random().toString(36).slice(2)}`,s=document.createElement('script'),done=()=>{delete window[cb];s.remove()};const timer=setTimeout(()=>{done();reject(Error('行情超时'))},9000);window[cb]=data=>{clearTimeout(timer);done();resolve(data)};s.onerror=()=>{clearTimeout(timer);done();reject(Error('行情不可用'))};s.src=`${url}${url.includes('?')?'&':'?'}cb=${cb}`;document.head.appendChild(s)})}
+    async function loadQuote(code){const p=await jsonp(`https://push2.eastmoney.com/api/qt/stock/get?secid=${secid(code)}&fields=f43,f46,f60`),d=p.data;if(!d)throw Error('行情为空');return [code,{price:d.f43/1000,open:d.f46/1000,previous:d.f60/1000}]}
+    async function loadBars(code){const p=await jsonp(`https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=${secid(code)}&klt=101&fqt=1&lmt=25&end=20500101&fields1=f1,f2,f3,f4,f5,f6,f7,f8&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61`);return (p.data?.klines||[]).map(x=>{const v=x.split(',');return{date:v[0],open:+v[1],close:+v[2]}})}
+
+    function snapshot(){const fallback={'512890':signal?.defense_close,'512480':signal?.selected_offense==='512480'?signal.selected_signal_close:NaN};const rows=account.holdings.map(p=>{const q=quotes[p.code],price=q?.price??fallback[p.code],value=p.shares*price;return{...p,open:q?.open,price,value,pnl:value-p.shares*p.cost}});const equity=account.cash+rows.reduce((s,r)=>s+(Number.isFinite(r.value)?r.value:0),0);const weights=signal?{'512890':signal.target_512890,[signal.selected_offense]:signal.target_offense}:{};const codes=[...new Set([...rows.map(r=>r.code),...Object.keys(weights)])];const deltas=signal?codes.map(code=>{const price=quotes[code]?.price??fallback[code],held=rows.find(r=>r.code===code)?.shares||0,target=Number.isFinite(price)?Math.floor(equity*(weights[code]||0)/price/100)*100:held;return{code,held,target,delta:target-held}}).filter(x=>x.delta):[];return{rows,equity,deltas}}
+    function render(){if(!account)return;const s=snapshot(),invested=s.rows.reduce((n,r)=>n+(Number.isFinite(r.value)?r.value:0),0),pnl=s.rows.reduce((n,r)=>n+(Number.isFinite(r.pnl)?r.pnl:0),0);const dates=[...new Set([...(bars['512890']||[]).map(x=>x.date),...(bars['512480']||[]).map(x=>x.date)])].sort().reverse().slice(0,20),latest=dates[0],stale=signal&&latest&&signal.signal_date<latest;
+      $('signal-time').textContent=signal?`信号截至 ${signal.signal_date} 收盘`:'信号读取中';$('signal-pill').textContent=stale?'信号尚未追上最新行情':signal?.status||'读取中';$('signal-pill').className=`pill ${stale?'warn':''}`;$('next-action').textContent=!signal?'正在读取下一交易日动作':s.deltas.length?`${signal.next_execution_date}：有 ${s.deltas.length} 项机械调仓差异`:`${signal.next_execution_date}：无需机械调仓`;$('reason').textContent=signal?.signal_reason||'使用完整收盘数据生成信号，盘中价格只用于估值。';
+      $('equity').textContent=money(s.equity);$('allocation').textContent=`持仓 ${s.equity?pct(invested/s.equity):'—'} · 现金 ${s.equity?pct(account.cash/s.equity):'—'}`;$('pnl').textContent=`持仓浮盈亏 ${money(pnl)}`;$('pnl').className=pnl>=0?'up':'down';$('target-defense').textContent=signal?pct(signal.target_512890):'—';$('defense-reason').textContent=signal?.defense_reason||'—';$('target-offense').textContent=signal?pct(signal.target_offense):'—';$('offense-name').textContent=signal?`${signal.selected_offense} ${signal.selected_offense_name}`:'—';$('target-cash').textContent=signal?pct(Math.max(0,1-signal.target_512890-signal.target_offense)):'—';$('execution-date').textContent=signal?.next_execution_date||'—';
+      $('positions').innerHTML=s.rows.map(r=>`<tr><td>${r.code}</td><td>${r.shares.toLocaleString()}</td><td>${r.cost.toFixed(3)}</td><td>${r.open?.toFixed(3)||'—'}</td><td>${r.price?.toFixed(3)||'—'}</td><td>${money(r.value)}</td><td class="${r.pnl>=0?'up':'down'}">${money(r.pnl)}</td></tr>`).join('');$('actions').innerHTML=!signal?'<li>等待信号</li>':!s.deltas.length?'<li><b>无份额差异</b><span>等待下一次完整收盘信号</span></li>':s.deltas.map(x=>`<li><b>${x.delta>0?'买入':'卖出'} ${Math.abs(x.delta).toLocaleString()} 份 ${x.code}</b><span>当前 ${x.held.toLocaleString()} → 机械目标 ${x.target.toLocaleString()}</span></li>`).join('');
+      const dm=Object.fromEntries((bars['512890']||[]).map(x=>[x.date,x])),om=Object.fromEntries((bars['512480']||[]).map(x=>[x.date,x]));$('history').innerHTML=dates.map(d=>`<tr class="${d===signal?.signal_date?'signal-row':''}"><td>${d}</td><td>${dm[d]?.open.toFixed(3)||'—'}</td><td>${dm[d]?.close.toFixed(3)||'—'}</td><td>${om[d]?.open.toFixed(3)||'—'}</td><td>${om[d]?.close.toFixed(3)||'—'}</td><td>${d===signal?.signal_date?`512890 ${pct(signal.target_512890)} · ${signal.selected_offense} ${pct(signal.target_offense)}`:'—'}</td></tr>`).join('')}
+    async function refresh(){try{$('update-status').textContent='正在更新…';const [sg,qs,bs]=await Promise.all([fetch(`${SOURCE}?t=${Date.now()}`,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('信号读取失败');return r.json()}),Promise.allSettled(['512890','512480'].map(loadQuote)),Promise.all([loadBars('512890'),loadBars('512480')])]);signal=sg;quotes={};qs.forEach(x=>{if(x.status==='fulfilled')quotes[x.value[0]]=x.value[1]});bars={'512890':bs[0],'512480':bs[1]};render();$('update-status').textContent=`已更新：${new Date().toLocaleString('zh-CN',{hour12:false})}`}catch(e){$('update-status').textContent=`部分数据暂不可用：${e.message}`;render()}}
+    $('unlock-form').addEventListener('submit',async e=>{e.preventDefault();$('gate-error').textContent='正在解密…';try{account=await decrypt($('password').value);$('password').value='';$('gate').classList.add('hidden');$('app').classList.remove('hidden');render();refresh()}catch{$('gate-error').textContent='密码不正确，或本机保存的数据已损坏。'}});
+    $('lock').onclick=()=>{account=key=null;$('app').classList.add('hidden');$('gate').classList.remove('hidden');$('gate-error').textContent='';$('password').focus()};$('refresh').onclick=refresh;$('edit').onclick=()=>{const f=$('account-form');f.cash.value=account.cash;for(const p of account.holdings){f[`shares-${p.code}`].value=p.shares;f[`cost-${p.code}`].value=p.cost}$('modal').classList.remove('hidden')};$('cancel').onclick=()=>$('modal').classList.add('hidden');
+    $('account-form').addEventListener('submit',async e=>{e.preventDefault();const f=e.currentTarget,next={v:1,updated:new Date().toISOString().slice(0,10),cash:+f.cash.value,holdings:[{code:'512890',name:'红利低波',shares:+f['shares-512890'].value,cost:+f['cost-512890'].value},{code:'512480',name:'半导体ETF',shares:+f['shares-512480'].value,cost:+f['cost-512480'].value}]};if(next.cash<0||next.holdings.some(p=>p.shares<0||p.cost<0||!Number.isInteger(p.shares)))return;await encryptSave(next);account=next;$('modal').classList.add('hidden');render()});
+  </script>
+</body>
+</html>
